@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "Google Sans", sans-serif;
+    min-height: 100vh;
+    background: linear-gradient( to top, #953cc5, #9c66b9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    text-align: center;
+    flex-direction: column;
+}
+
+header h1{
+    font-size: 25px;
+    color: #ffffff;
+    font-family: "Google Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: bold;
+    font-weight: 700;
+    font-variation-settings:
+    "GRAD" 0;
+}
+
+.principais{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.box-txt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    justify-content: center;
+    margin: 0px;
+}
+
+.box-txt span{
+    color: #ffffff;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: -20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.box-txt h2{
+    font-family: "Google Sans", sans-serif;
+    font-weight: bold;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;    
+    color: #ffffff;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    line-height: 70px;
+    border: 2px solid #A535DF; /* Espessura, estilo e cor da borda */
+    border-radius: 8px;        /* Deixa os cantos arredondados */
+    padding: 8px 16px;         /* Espaço interno entre o texto e a borda */
+    display: inline-block; 
+    background-color: #A535DF;
+}
+
+.box-txt h3{
+    font-family: "Google Sans", sans-serif;
+    font-weight: bold;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;    
+    color: #ffffff;
+    margin-top: 30px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 30px;
+}
+
+.box-txt h4{
+    font-family: "Google Sans", sans-serif;
+    font-weight: bold;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;    
+    color: #ffffff;
+    margin-bottom: 0px;
+    line-height: 70px;
+}
+
+.btn-principais{
+    font-family: "Google Sans", sans-serif;
+    background: #A535DF;
+    font-style: bold;
+    font-weight: 700;
+    padding: 25px 35px;
+    text-decoration: none;
+    color: white;
+    border-radius: 20px;
+    transition: 0.2s all;
+    margin-bottom: 30px;
+    justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-principais:hover {
+    background: #932cc7;
+    font-size: 20px;
+}
+
+.btn-principais2{
+    font-family: "Google Sans", sans-serif;
+    background: #A535DF;
+    font-style: bold;
+    font-weight: 700;
+    padding: 25px 35px;
+    text-decoration: none;
+    color: white;
+    border-radius: 20px;
+    transition: 0.2s all;
+    margin-bottom: 30px; 
+    justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-principais2:hover {
+    background: #932cc7;
+    font-size: 20px;
+}
+
+.secundarios{
+    display:block;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.box-txt2 span{
+    color: #ffffff;
+    font-weight: 700;
+    font-style: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.logo-pechincha{
+    border-radius: 200px;
+    height: 100px;
+}
+
+.copyright{
+    display: flex;
+    width: 50%;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.box-txt3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    justify-content: center;
+    margin-top: 100px;
+    color: rgb(217, 170, 255);
+    text-align: center;
+}
