@@ -191,3 +191,157 @@ header h1{
     color: rgb(217, 170, 255);
     text-align: center;
 }
+
+
+/* =================================
+   RESPONSIVIDADE - TABLETS E CELULARES
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        width: 100%;
+        min-height: 100vh;
+        padding: 20px 0;
+        justify-content: flex-start;
+        overflow-x: hidden;
+    }
+
+    /* CABEÇALHO */
+
+    header {
+        width: 100%;
+        height: auto;
+        margin-bottom: 30px;
+        padding: 0 15px;
+    }
+
+    .logo-pechincha {
+        height: 85px;
+        max-width: 100%;
+    }
+
+    header h1 {
+        font-size: 22px;
+        margin-top: 15px;
+    }
+
+    /* CONTEÚDO PRINCIPAL */
+
+    .principais {
+        width: 100%;
+        padding: 0 18px;
+    }
+
+    .box-txt {
+        width: 100%;
+        max-width: 500px;
+        padding: 0;
+    }
+
+    .box-txt span {
+        font-size: 12px;
+        letter-spacing: 1px;
+        line-height: 22px;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .box-txt h2 {
+        width: 100%;
+        font-size: 19px;
+        letter-spacing: 1px;
+        line-height: 32px;
+        margin: 10px 0 25px;
+        padding: 12px;
+    }
+
+    .box-txt h3 {
+        width: 100%;
+        font-size: 14px;
+        letter-spacing: 1px;
+        line-height: 25px;
+        margin: 10px 0 25px;
+    }
+
+    /* BOTÕES */
+
+    .btn-principais,
+    .btn-principais2 {
+        width: 100%;
+        max-width: 420px;
+        min-height: 65px;
+        padding: 15px 12px;
+        font-size: 13px;
+        text-align: center;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .btn-principais:hover,
+    .btn-principais2:hover {
+        font-size: 13px;
+    }
+
+    /* INFORMAÇÕES SECUNDÁRIAS */
+
+    .secundarios {
+        width: 100%;
+        padding: 15px 18px;
+    }
+
+    .box-txt2 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .box-txt2 span {
+        font-size: 11px;
+        letter-spacing: 1px;
+        line-height: 20px;
+    }
+
+    /* COPYRIGHT */
+
+    .copyright {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    .box-txt3 {
+        width: 100%;
+        margin-top: 45px;
+        font-size: 11px;
+        line-height: 22px;
+    }
+
+}
+
+/* CELULARES PEQUENOS */
+
+@media screen and (max-width: 380px) {
+
+    header h1 {
+        font-size: 19px;
+    }
+
+    .box-txt h2 {
+        font-size: 17px;
+        line-height: 27px;
+    }
+
+    .btn-principais,
+    .btn-principais2 {
+        font-size: 11px;
+        padding: 12px 8px;
+    }
+
+    .btn-principais:hover,
+    .btn-principais2:hover {
+        font-size: 11px;
+    }
+
+}
