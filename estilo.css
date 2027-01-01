@@ -9,7 +9,7 @@ body{
     margin: 0;
     font-family: "Google Sans", sans-serif;
     min-height: 100vh;
-    background: linear-gradient( to top, #DFC4EE, #CA9DE2);
+    background: linear-gradient( to top, #953CC5, #9C66B9);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -108,7 +108,7 @@ header h1{
 
 .btn-principais{
     font-family: "Google Sans", sans-serif;
-    background: #A535DF;
+    background: #860ac7;
     font-style: bold;
     font-weight: 700;
     padding: 25px 35px;
@@ -124,13 +124,13 @@ header h1{
 }
 
 .btn-principais:hover {
-    background: #932cc7;
+    background: #7602b3;
     font-size: 20px;
 }
 
 .btn-principais2{
     font-family: "Google Sans", sans-serif;
-    background: #A535DF;
+    background: #860ac7;
     font-style: bold;
     font-weight: 700;
     padding: 25px 35px;
@@ -146,7 +146,7 @@ header h1{
 }
 
 .btn-principais2:hover {
-    background: #932cc7;
+    background: #7602b3;
     font-size: 20px;
 }
 
